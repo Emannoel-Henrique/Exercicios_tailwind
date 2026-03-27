@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Central de Exercícios</title>
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="p-6 border-b border-gray-700 flex justify-between items-center">
+        <h1 class="text-3xl font-bold text-indigo-400">🚀 Meus Exercícios</h1>
+        <p id="relogio" class="text-sm text-gray-400 font-mono"></p>
+    </header>
+
+    <!-- MAIN -->
+    <main class="flex-grow flex items-center justify-center p-6">
+        <div class="grid md:grid-cols-3 gap-6 w-full max-w-5xl">
+
+            <!-- CARD 1 -->
+            <div onclick="irPara('exercicio_1')"
+                class="cursor-pointer bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 hover:bg-indigo-600 transition-all duration-300">
+                <h2 class="text-2xl font-bold mb-2">Exercício 1</h2>
+                <p class="text-gray-300">Primeiro desafio de lógica e cálculo.</p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div onclick="irPara('exercicio_2')"
+                class="cursor-pointer bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 hover:bg-pink-600 transition-all duration-300">
+                <h2 class="text-2xl font-bold mb-2">Exercício 2</h2>
+                <p class="text-gray-300">Trabalhando com condições e valores.</p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div onclick="irPara('exercicio_3')"
+                class="cursor-pointer bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 hover:bg-green-600 transition-all duration-300">
+                <h2 class="text-2xl font-bold mb-2">Exercício 3</h2>
+                <p class="text-gray-300">Cálculos com transporte e lógica.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center p-4 border-t border-gray-700 text-gray-500 text-sm">
+        Feito por você 😎 • 2026
+    </footer>
+
+    <script>
+        function irPara(exercicio) {
+            window.location.href = `${exercicio}/index.html`
+        }
+
+        function atualizarRelogio() {
+            const now = new Date()
+            const options = { dateStyle: 'short', timeStyle: 'medium' }
+            document.getElementById('relogio').innerText = now.toLocaleString('pt-BR', options)
+        }
+
+        setInterval(atualizarRelogio, 1000)
+        atualizarRelogio()
+    </script>
+
+</body>
+
+</html>
