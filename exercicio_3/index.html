@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 3</title>
+</head>
+
+<body class="bg-gradient-to-br from-gray-800 to-gray-900 flex items-center justify-center min-h-screen font-sans">
+
+<div class="w-full max-w-lg p-10 bg-gray-800 border border-gray-700 rounded-3xl shadow-xl flex flex-col gap-6">
+
+    <h1 class="text-3xl font-light text-center text-gray-200">
+        Pessoas Totais
+    </h1>
+
+    <div class="flex flex-col gap-2">
+        <label for="numero1" class="text-gray-400 text-sm">Quantidade de pessoas</label>
+        <input type="number" id="numero1"
+        class="bg-transparent border-b-2 border-gray-600 p-2 text-white focus:outline-none focus:border-blue-400 transition">
+    </div>
+
+    <button onclick="Salario_final()"
+    class="bg-blue-500 text-white py-2 rounded-full hover:bg-blue-600 transition duration-300 shadow-md">
+        Calcular
+    </button>
+
+    <div class="flex flex-col gap-2">
+        <label for="resultado" class="text-gray-400 text-sm">Resultado</label>
+        <input type="text" id="resultado" readonly
+        class="bg-transparent border-b-2 border-gray-600 p-2 text-center text-lg font-medium text-blue-400">
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
