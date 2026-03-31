@@ -24,4 +24,7 @@
                         const resultado = salario * 1.05;
                         res.value = resultado.toFixed(2);
                     }
+                        else {
+                            res.value = "Valor inválido";
+                        }
         }

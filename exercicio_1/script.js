@@ -21,8 +21,11 @@
                     const resultado = (valor_hora * n3.value) * 1.5;
                     res.value = resultado.toFixed(2);
                 }
-                    else {
-                        const resultado = ((valor_hora * n2.value)) + (((valor_hora * n3.value) * 1.5));
-                        res.value = resultado.toFixed(2);
+                    else if (n1.value <= 1 && n2.value !== "" && n3.value !== "") {
+                        res.value = "Valor inválido";
                     }
+                        else {
+                            const resultado = ((valor_hora * n2.value)) + (((valor_hora * n3.value) * 1.5));
+                            res.value = resultado.toFixed(2);
+                        }
         }
