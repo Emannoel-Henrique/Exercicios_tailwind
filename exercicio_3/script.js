@@ -24,4 +24,7 @@
                         const resultado = pessoas * 3.60;
                         res.value = resultado.toFixed(2);
                     }
+                        else {
+                            res.value = "Valor inválido";
+                        }
         }

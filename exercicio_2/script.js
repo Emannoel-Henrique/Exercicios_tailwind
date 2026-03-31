@@ -8,7 +8,7 @@
 
         function Salario_final(){
             let salario = n1.value;
-        if (salario <= 1200) {
+        if (salario <= 1200 && salario >= 0) {
             const resultado = salario * 1.16;
             res.value = resultado.toFixed(2);
         }

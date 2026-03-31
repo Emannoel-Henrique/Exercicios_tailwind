@@ -9,15 +9,15 @@
 
         function Salario_final(){
             let valor_hora = n1.value / 200;
-        if (n2.value === "" && n3.value === "") {
+        if (n1.value >= 1 && n2.value === "" && n3.value === "") {
             const resultado = valor_hora;
             res.value = resultado.toFixed(2);
         }
-            else if (n3.value === "") {
+            else if (n1.value >= 1 && n3.value === "") {
                 const resultado = (valor_hora * n2.value);
                 res.value = resultado.toFixed(2);
             }
-                else if (n2.value === "") {
+                else if (n1.value >= 1 && n2.value === "") {
                     const resultado = (valor_hora * n3.value) * 1.5;
                     res.value = resultado.toFixed(2);
                 }
